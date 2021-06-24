@@ -1,4 +1,3 @@
-# Custard UI Flow
 
 🔗 [UI Flow](https://miro.com/app/board/o9J_kug6NV0=/)
 
